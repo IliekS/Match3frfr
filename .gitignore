@@ -1,0 +1,13 @@
+# Love2D
+*.love
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.vscode/
+.idea/
+
+# Lua cache / temp
+*.swp
